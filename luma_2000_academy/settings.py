@@ -320,7 +320,7 @@ else:
             "ENGINE": DB_ENGINE,
             "NAME": config(
                 "DB_NAME",
-                default="psudosphere",
+                default="ryacksonfungo_psudosphere",
             ),
             "USER": config(
                 "DB_USER",
