@@ -324,7 +324,7 @@ else:
             ),
             "USER": config(
                 "DB_USER",
-                default="root",
+                default="ryacksonfungo",
             ),
             "PASSWORD": config(
                 "DB_PASSWORD",
@@ -332,7 +332,7 @@ else:
             ),
             "HOST": config(
                 "DB_HOST",
-                default="127.0.0.1",
+                default="mysql-ryacksonfungo.alwaysdata.net",
             ),
             "PORT": config(
                 "DB_PORT",
