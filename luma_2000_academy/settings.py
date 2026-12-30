@@ -99,6 +99,7 @@ AUTH_USER_MODEL = "accounts.CustomUser"
 CORS_ALLOWED_ORIGINS = list(dict.fromkeys(
     [
         "http://localhost:5173",
+        "https://ryacksonfungo.alwaysdata.net/",
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
@@ -116,6 +117,7 @@ CORS_ALLOWED_ORIGINS = list(dict.fromkeys(
 CSRF_TRUSTED_ORIGINS = list(dict.fromkeys(
     [
         "http://localhost:5173",
+        "https://ryacksonfungo.alwaysdata.net",
         "http://127.0.0.1:5173",
         "http://localhost:5174",
         "http://127.0.0.1:5174",
@@ -219,7 +221,7 @@ DEFAULT_FROM_EMAIL = config(
 
 FRONTEND_URL = config(
     "FRONTEND_URL",
-    default="http://localhost:5173" if DEBUG else "",
+    default="https://ryacksonfungo.alwaysdata.net/, http://localhost:5173" if DEBUG else "",
 )
 
 # Password reset
