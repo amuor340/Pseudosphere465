@@ -39,7 +39,7 @@ ALLOWED_HOSTS = [
     host.strip()
     for host in config(
         "ALLOWED_HOSTS",
-        default="localhost,127.0.0.1",
+        default="ryacksonfungo.alwaysdata.net, localhost,",
     ).split(",")
     if host.strip()
 ]
